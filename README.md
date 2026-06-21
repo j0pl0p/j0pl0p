@@ -1,4 +1,6 @@
-## Hi there 👋
+студент 2 курса пми вшэ фкн
+
+возьмите меня на работу пожалуйста
 
 <!--
 **j0pl0p/j0pl0p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
